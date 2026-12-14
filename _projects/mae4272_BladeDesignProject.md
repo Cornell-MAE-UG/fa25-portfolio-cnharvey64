@@ -1,9 +1,8 @@
-
 ---
 layout: project
 title: MAE 4272 - Wind Turbine Blade Design
-description: Design, aerodynamic analysis, and experimental testing of a three-blade wind turbine.
-technologies: [Autodesk Fusion, MATLAB, BEM Analysis, Wind Tunnel Testing]
+description: Design and experimental analysis of wind turbine blades
+technologies: [Autodesk Fusion , MATLAB, BEM Analysis]
 image: /assets/images/blade-cad.png
 ---
 
@@ -53,4 +52,3 @@ The blades were tested in a wind tunnel at wind velocities of 5, 5.5, 6, and 7 m
 ## My Contributions
 
 My primary contributions included developing the experimental test plan and conducting the mathematical analysis of the experimental data in MATLAB. This involved determining the testing procedure, generating plots, and calculating power coefficients and tip speed ratios to evaluate the performance of our blade design and identify areas for future improvement.
-

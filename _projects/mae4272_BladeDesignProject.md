@@ -3,7 +3,7 @@ layout: project
 title: MAE 4272 - Wind Turbine Blade Design
 description: Design and experimental analysis of wind turbine blades
 technologies: [Autodesk Fusion , MATLAB, BEM Analysis]
-image: /assets/images/wind_tunnel.png
+image: /assets/images/wind-tunnel.png
 ---
 
 ## Project Overview

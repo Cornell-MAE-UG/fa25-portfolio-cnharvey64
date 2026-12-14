@@ -52,5 +52,5 @@ The blades were tested in a wind tunnel at wind velocities of 5, 5.5, 6, and 7 m
 
 ## My Contributions
 
-My primary contributions included the development of the blade geometry in Autodesk Fusion, dimensional verification of the final design, experimental planning and wind tunnel testing, and post-processing of the experimental data in MATLAB. This included analyzing mechanical power production, power coefficients, and tip speed ratios to evaluate the performance of our design and identify potential improvements.
+My primary contributions included developing the experimental test plan and conducting the mathematical analysis of the experimental data in MATLAB. This involved determining the testing procedure, generating plots, and calculating power coefficients and tip speed ratios to evaluate the performance of our blade design and identify areas for future improvement.
 
